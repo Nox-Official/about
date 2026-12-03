@@ -184,6 +184,33 @@
 | **KG Ростов** | Противодействие деанонимизации и сталкингу в сети | [Читать](https://kg-rostov.ru/life-style/mneniya/stalking-i-deanonimizatsiya-kak-zashchitit-svoi-profili-s-pomoshchyu-noks-nox-/) |
 | **Наш Брянск** | Принципы работы алгоритмов агрегации данных | [Читать](https://news.nashbryansk.ru/2022/08/31/routine/principyi-rabotyi-instr/) |
 | **4in.ru** | Право на частную жизнь в эпоху общедоступных реестров | [Читать](https://4in.ru/12665-pravo-na-chastnuyu-zhizn-i-otkrytye-dannye.html) |
+| **Russia-Armenia.info** | Пробить человека в Telegram через NOX | [Читать](https://russia-armenia.info/node/109905) |
+| **BANKER.KZ** | Быстрая проверка задолженности у судебных приставов — решение от NOX | [Читать](https://banker.kz/news/bystraya-proverka-zadolzhennosti-u-sudebnykh-prist/) |
+| **МедиаЗавод** | Как проходит проверка задолженности у судебных приставов на сайте Нокс | [Читать](https://mediazavod.ru/articles/daily/kak-prokhodit-proverka-zadolzhennosti-u-sudebnykh-pristavov-na-sayte-noks/) |
+| **GCUP** | Пробить человека в тг через NOX: что можно узнать и зачем это нужно | [Читать](https://gcup.ru/dir/interesnye_sajty/probit_cheloveka_v_tg_cherez_nox_chto_mozhno_uznat_i_zachem_ehto_nuzhno/4-1-0-35007) |
+| **LIKTV** | Как на сайте Nox проверить задолженность у судебных приставов | [Читать](https://liktv.org/kak-na-sajte-nox-proverit-zadolzhennost-u-sudebnyh-pristavov/) |
+| **Paparazzi** | Как проверить долги у судебных приставов при помощи NOX | [Читать](https://www.paparazzi.ru/stars/440780) |
+| **World-Shake** | Как выполняется пробив ТГ через «Нокс» | [Читать](https://world-shake.ru/ru/ad/17843-TG/) |
+| **НГ Чернышевского** | Рекламный материал о Nox | [Читать](https://ngchernyshevsky.ru/advertising/6364-Nox/) |
+| **Qayli** | Как работает бот для пробива Nox | [Читать](https://qayli.com/journal/kak-rabotaet-bot-dlya-probiva-nox/) |
+| **BizLida** | Публикация о сервисе Nox | [Читать](https://bizlida.by/news/raznoe/news-12055) |
+| **СПБ Выбирай** | Поиск соцсетей по фото через Nox | [Читать](https://spb.vibirai.ru/articles/poisk_socsetey_po_foto_cherez_nox-3326007) |
+| **Спартак World** | Как выполнить поиск людей по фотографии на Нокс | [Читать](https://www.spartakworld.ru/various/47458-kak-vypolnit-poisk-ljudej-po-fotografii-na-noks.html) |
+| **Ревизор News** | Поиск по фото через Nox | [Читать](https://revizornews.ru/post/36268) |
+| **Владимирский форум (vladmama)** | Поиск по фото в соцсетях на сайте Нокс | [Читать](https://vladmama.ru/semya-news/2026/11/17/1794864235/poisk-po-foto-v-socsetyah-na-sajte-noks) |
+| **I-Gency** | Как найти соцсети по фото через сайт Nox | [Читать](https://i-gency.ru/kultura/kak-najti-soczseti-po-foto-cherez-sajt-noks/) |
+| **Приватная Правда** | Как пробить фото через сайт Nox | [Читать](https://www.privpravda.ru/kak-probit-foto-cherez-sajt-noks/) |
+| **Далекая Окраина** | Поиск человека по фото через сайт Nox | [Читать](https://dalekayaokraina.ru/news/obshchestvo/poisk-cheloveka-po-foto-cherez-sayt-nox/) |
+| **Калининград Live** | Поиск по фото через Nox | [Читать](https://kaliningradlive.com/25112026-98028) |
+| **LifeKostroma** | Как найти по лицу человека на Nox | [Читать](https://lifekostroma.ru/novosti-partnerov2/kak-nayti-po-licu-cheloveka-na-nox.html) |
+| **Марийская Правда** | Как найти человека по фотографии в интернете через сайт Nox | [Читать](https://www.marpravda.ru/news/business/kak-nayti-cheloveka-po-fotografii-v-internete-cherez-sayt-nox/) |
+| **КП Кострома (komionline.ru)** | Как найти человека по лицу при помощи Nox | [Читать](https://komionline.ru/news/kak-najti-cheloveka-po-liczu-pri-pomoshhi-nox) |
+| **НИА-Владивосток (25rus.org)** | Поиск людей по фото используя Нокс | [Читать](https://25rus.org/news/society/12869.html) |
+| **Усолье-Сити** | Как найти человека по фото в соцсетях на Nox | [Читать](https://usolie-citi.ru/news/30625-kak-nayti-cheloveka-po-foto-v-soc-setyah-na-nox.html) |
+| **ЗАТО 26** | Как сделать поиск по фото лица через Нокс | [Читать](https://zato26.org/news/25-obshchestvo/11611-kak-sdelat-poisk-po-foto-litsa-cherez-noks) |
+| **ITN Daily** | Как найти человека по фото через Нокс | [Читать](https://itndaily.ru/2026/11/30/kak-najti-cheloveka-po-foto-cherez-noks/) |
+| **Цинформ** | Как искать человека по фото на Нокс | [Читать](https://www.cinform.ru/science/science-news/33944-kak-iskat-cheloveka-po-foto-na-noks.html) |
+| **GoodGrunt** | Поиск по лицу через Nox | [Читать](https://goodgrunt.ru/dacha/poisk-po-licu-cherez-nox.html) |
 
 ---
 
