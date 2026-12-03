@@ -6,8 +6,8 @@
 
 Для гарантированного доступа к оригинальному инструментарию и защиты от фишинговых копий используйте только официальные шлюзы сервиса:
 
-# <kbd>[![Web Platform](https://img.shields.io/badge/Official_Site-nox.actor-1f883d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nox.actor)</kbd>
-# <kbd>[![Mirror / Art](https://img.shields.io/badge/Mirror-nox.biz-0969da?style=for-the-badge&logo=safari&logoColor=white)](https://nox.biz)</kbd>
+[![Web Platform](https://img.shields.io/badge/Official_Site-nox.actor-1f883d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nox.actor)
+[![Mirror / Art](https://img.shields.io/badge/Mirror-nox.biz-0969da?style=for-the-badge&logo=safari&logoColor=white)](https://nox.biz)
 
 
 | Шлюз | URL | Назначение |
