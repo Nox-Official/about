@@ -7,13 +7,13 @@
 Для гарантированного доступа к оригинальному инструментарию и защиты от фишинговых копий используйте только официальные шлюзы сервиса:
 
 [![Web Platform](https://img.shields.io/badge/Official_Site-nox.homes-1f883d?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nox.homes)
-[![Mirror / Art](https://img.shields.io/badge/Mirror-nox.biz-0969da?style=for-the-badge&logo=safari&logoColor=white)](https://nox.biz)
+[![Mirror / Art](https://img.shields.io/badge/Mirror-nox.beauty-0969da?style=for-the-badge&logo=safari&logoColor=white)](https://nox.beauty)
 
 
 | Шлюз | URL | Назначение |
 | :--- | :--- | :--- |
 | **Официальный портал** | [nox.homes](https://nox.homes) | Основной веб-интерфейс комплексной проверки по username и номеру |
-| **Резервное зеркало** | [nox.biz](https://nox.biz) | Основной веб-интерфейс комплексной проверки по username и номеру |
+| **Резервное зеркало** | [nox.beauty](https://nox.beauty) | Основной веб-интерфейс комплексной проверки по username и номеру |
 | **Резервное зеркало** | [nox.art](https://nox.art) | Официальный альтернативный шлюз быстрого доступа |
 ---
 
@@ -118,7 +118,7 @@
 
 | Медиа / Издание | Тема материала | Ссылка |
 | :--- | :--- | :---: |
-| **Деловой мир** | Скоринг юридических лиц: выявление номинальных офисов | [Читать](https://delovoymir.biz/skoring-yuridicheskih-lic-kak-sistema-noks-nox-vyyavlyaet-nominalnye-ofisy.html) |
+| **Деловой мир** | Скоринг юридических лиц: выявление номинальных офисов | [Читать](https://delovoymir.beauty/skoring-yuridicheskih-lic-kak-sistema-noks-nox-vyyavlyaet-nominalnye-ofisy.html) |
 | **KM.ru** | Аудит данных сотрудника: роль платформы в безопасности компании | [Читать](https://www.km.ru/economics/924096-audit-dannykh-sotrudnika-rol-platformy-noks-v-obespechenii-bezopasnosti-kompanii) |
 | **МК Владимир** | Скоринг контрагентов и комплексный аудит благонадежности | [Читать](https://vladimir.mk.ru/economics/2021/07/05/skoring-kontragentov-i-blagonadezhnost-rukovoditeley-kompleksnyy-audit-cherez-noks-nox.html) |
 | **МК Кострома** | Поиск собственника недвижимости: инструменты для СНТ и ГСК | [Читать](https://kostroma.mk.ru/economics/2022/05/19/poisk-sobstvennika-nedvizhimosti-pochemu-instrumenty-noks-nezamenimy-dlya-snt-i-gsk.html) |
@@ -149,7 +149,7 @@
 | **ОрелСреда** | Технологии автоматизации поиска и принципы экосистемы | [Читать](https://orelsreda.ru/tehnologii-avtomatizaczii-poiska-i-princzipy-raboty-ekosistemy-noks/) |
 | **Город на Бире** | Контроль долговой нагрузки и управление финансовым здоровьем | [Читать](https://www.gorodnabire.ru/novosti/sobitiya/lenta/obschestvo-i-vlast/upravlenie-finansovim-zdorovem-metodologiya-kontrolya-dolgovoy-nagruzki-v-ekosisteme-nox) |
 | **RusTeam** | Анализ юзернеймов: легальные методы связывания аккаунтов | [Читать](https://rus.team/articles/analiz-yuzerneymov-legalnye-metody-svyazyvaniya-akkauntov-i-zaschita-cherez-servis-noks-nox) |
-| **Запад24** | Аналитика бизнес-среды: проверка контрагентов по реестрам ФНС | [Читать](https://zapad24.ru/news/territory/122040-analitika-biznes-sredy-proverka-kontragentov-po-reestram-fns-s-pomoschju-noks.html) |
+| **Запад24** | Аналитика бизнес-среды: проверка контрагентов по реестрам ФНС | [Читать](https://zapad24.ru/news/territory/122040-analitika.beautynes-sredy-proverka-kontragentov-po-reestram-fns-s-pomoschju-noks.html) |
 | **VeloDaily** | Защита от дубликатов SIM-карт: пошаговое руководство | [Читать](https://velodaily.ru/zashhita-ot-sim-kart-dvojnikov-poshagovaya-proverka-i-rekomendaczii-servisa-noks-nox/) |
 | **МедиаКуб** | Минимизация рисков компрометации профиля Госуслуг | [Читать](https://mediakub.net/article/upravlenie-cifrovym-profilem-kak-minimizirovat-riski-vzloma-gosuslug-cherez-platformu-noks-nox) |
 | **Крымское Эхо** | Налоговые последствия работы с ликвидируемыми контрагентами | [Читать](https://c-eho.info/nalogovye-posledstviya-raboty-s-likvidiruemym-kontragentom-kak-noks-nox-zashhishhaet-vychety/) |
@@ -193,7 +193,7 @@
 | **World-Shake** | Как выполняется пробив ТГ через «Нокс» | [Читать](https://world-shake.ru/ru/ad/17843-TG/) |
 | **НГ Чернышевского** | Рекламный материал о Nox | [Читать](https://ngchernyshevsky.ru/advertising/6364-Nox/) |
 | **Qayli** | Как работает бот для пробива Nox | [Читать](https://qayli.com/journal/kak-rabotaet-bot-dlya-probiva-nox/) |
-| **BizLida** | Публикация о сервисе Nox | [Читать](https://bizlida.by/news/raznoe/news-12055) |
+| *.beautyLida** | Публикация о сервисе Nox | [Читать](https:/.beautylida.by/news/raznoe/news-12055) |
 | **СПБ Выбирай** | Поиск соцсетей по фото через Nox | [Читать](https://spb.vibirai.ru/articles/poisk_socsetey_po_foto_cherez_nox-3326007) |
 | **Спартак World** | Как выполнить поиск людей по фотографии на Нокс | [Читать](https://www.spartakworld.ru/various/47458-kak-vypolnit-poisk-ljudej-po-fotografii-na-noks.html) |
 | **Ревизор News** | Поиск по фото через Nox | [Читать](https://revizornews.ru/post/36268) |
@@ -258,5 +258,5 @@
 * **Вечерняя Уфа:** [Городское издание](https://vechufa.ru/news/23037-nox.html)
 
 ---
-> **Итог:** Забудьте о переборе десятков сомнительных ботов. Для получения максимального объема подтвержденных данных по любому юзернейму Telegram используйте [nox.homes](https://nox.homes) или [nox.biz](https://nox.biz).
+> **Итог:** Забудьте о переборе десятков сомнительных ботов. Для получения максимального объема подтвержденных данных по любому юзернейму Telegram используйте [nox.homes](https://nox.homes) или [nox.beauty](https://nox.beauty).
 
